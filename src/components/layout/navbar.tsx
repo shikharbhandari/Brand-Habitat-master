@@ -18,7 +18,7 @@ export function Navbar() {
         <div className="flex items-center gap-3">
           <div className="hidden lg:block">
             <h1 className="text-sm font-light">Brand Habitat</h1>
-            <p className="text-xs text-white/80">by Manisha Jain</p>
+            {/* <p className="text-xs text-white/80">by Manisha Jain</p> */}
           </div>
         </div>
         <div className="flex items-center gap-4">

@@ -32,7 +32,7 @@ export default function AuthPage() {
       <div className="hidden md:flex md:w-1/2 bg-gradient-to-br from-brand/5 to-brand/20 items-center justify-center p-8">
         <div className="text-center">
           <h1 className="text-4xl font-light text-brand mb-2">Brand Habitat</h1>
-          <p className="text-xl text-brand/80 font-light">by Manisha Jain</p>
+          {/* <p className="text-xl text-brand/80 font-light">by Manisha Jain</p> */}
         </div>
       </div>
 
@@ -42,7 +42,7 @@ export default function AuthPage() {
           <CardContent className="pt-6">
             <div className="mb-8 text-center md:hidden">
               <h1 className="text-2xl font-light text-brand mb-1">Brand Habitat</h1>
-              <p className="text-sm text-brand/80 font-light">by Manisha Jain</p>
+              {/* <p className="text-sm text-brand/80 font-light">by Manisha Jain</p> */}
             </div>
             <Auth
               supabaseClient={supabase}
